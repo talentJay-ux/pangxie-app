@@ -4,7 +4,10 @@
 
 **下载：[pangxie.app](https://pangxie.app)** · [更新记录](https://pangxie.app/releases/) · [怎么开始](https://pangxie.app/start/)
 
-需要安卓 11 或更高的手机，和一个能用 Skydive 的 ChatGPT 账号（[OpenAI 的说明](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)）。
+需要安卓 11 或更高的手机，再加下面任意一样：
+
+- 能用 Skydive 的 ChatGPT 账号（[OpenAI 的说明](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)）
+- 你自己的 Claude API Key（[在这里创建](https://platform.claude.com/keys/api-keys)）
 
 ### 遇到问题，或者想要新功能
 
@@ -12,7 +15,7 @@
 
 所有人都能看到你写的内容：不要写密码、电话号码、聊天内容。
 
-这个仓库只收问题和建议，没有源代码。小螃蟹是独立的 app，和 OpenAI 没有关系。
+这个仓库只收问题和建议，没有源代码。小螃蟹是独立的 app，和 OpenAI、Anthropic 没有关系。
 
 ---
 
@@ -20,7 +23,10 @@ Say what you want done. Pangxie opens the apps on your Android phone, taps, scro
 
 **Download: [pangxie.app](https://pangxie.app/en/)** · [Release notes](https://pangxie.app/en/releases/) · [Getting started](https://pangxie.app/en/start/)
 
-You need a phone with Android 11 or later and a ChatGPT account that can use Skydive ([OpenAI's help page](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)).
+You need a phone with Android 11 or later, and one of these:
+
+- a ChatGPT account that can use Skydive ([OpenAI's help page](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows))
+- your own Claude API key ([create one here](https://platform.claude.com/keys/api-keys))
 
 ### Something went wrong, or you want something new
 
@@ -28,4 +34,4 @@ You need a phone with Android 11 or later and a ChatGPT account that can use Sky
 
 Everybody can read what you write here: leave out passwords, phone numbers and private messages.
 
-This repository is for problems and ideas only; it holds no source code. Pangxie is an independent app and is not related to OpenAI.
+This repository is for problems and ideas only; it holds no source code. Pangxie is an independent app and is not related to OpenAI or Anthropic.
