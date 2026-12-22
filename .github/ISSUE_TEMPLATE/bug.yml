@@ -1,0 +1,43 @@
+name: 反馈问题 / Report a problem
+description: 停住了、没按你说的做、闪退、装不上 / It stopped, did something else, crashed or would not install
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        所有人都能看到这里：不要写密码、电话号码、聊天内容。
+        Everybody can read this: leave out passwords, phone numbers and private messages.
+  - type: textarea
+    id: said
+    attributes:
+      label: 你让它做什么？ / What did you ask for?
+      placeholder: 例如：「打开相机拍一张照片」 / For example "Open the camera and take a photo"
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: 结果怎样？大概几点？ / What happened, and about when?
+      placeholder: 例如：相机打开了，但是没有拍，停了一分钟（今天 10:20） / The camera opened, then nothing for a minute (today, 10:20)
+    validations:
+      required: true
+  - type: input
+    id: pangxie_id
+    attributes:
+      label: 编号 / ID
+      description: 在 app 的「设置 → 关于」里，8 位。有了它才能找到这次的运行记录。 / In the app under Settings → About, 8 characters. It is how we find the log of this run.
+  - type: input
+    id: app_version
+    attributes:
+      label: 小螃蟹版本 / App version
+      placeholder: 1.0.800
+  - type: input
+    id: phone
+    attributes:
+      label: 手机型号 / Phone
+      placeholder: OPPO Find N5
+  - type: input
+    id: android
+    attributes:
+      label: 安卓版本 / Android version
+      placeholder: "16"
