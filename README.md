@@ -7,7 +7,7 @@
 需要安卓 11 或更高的手机，再加下面任意一样：
 
 - 能用 Skydive 的 ChatGPT 账号（[OpenAI 的说明](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)）
-- 你自己的 Claude API Key（[在这里创建](https://platform.claude.com/keys/api-keys)）
+- 其他模型：用 ChatGPT 套餐或 OpenRouter 登录，或者填上你自己的 API Key（DeepSeek、通义千问、Kimi、Claude、Gemini 等）。这种方式只能打字，不能说话
 
 ### 遇到问题，或者想要新功能
 
@@ -26,7 +26,7 @@ Say what you want done. Pangxie opens the apps on your Android phone, taps, scro
 You need a phone with Android 11 or later, and one of these:
 
 - a ChatGPT account that can use Skydive ([OpenAI's help page](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows))
-- your own Claude API key ([create one here](https://platform.claude.com/keys/api-keys))
+- another model: sign in with your ChatGPT plan or OpenRouter, or enter your own API key (DeepSeek, Qwen, Kimi, Claude, Gemini and others). This way you type your tasks; voice needs Skydive
 
 ### Something went wrong, or you want something new
 
